@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- noindex 페이지(remile/*)는 넣지 않는다 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://hakimlabs.com/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://hakimlabs.com/gatissim/privacy/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://hakimlabs.com/gatissim/delete-data/</loc><lastmod>2026-12-10</lastmod></url>
+</urlset>

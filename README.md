@@ -39,7 +39,10 @@ npx serve .
 
 ## 편집
 
-`index.html` 한 파일만 수정하면 됩니다. 제품 추가 시 Products 섹션에 카드 복사해서 붙여넣기.
+첫 화면은 `index.html`만 수정하면 됩니다. 제품 추가 시 Products 섹션에 카드 복사해서 붙여넣기.
+
+- 페이지를 추가하면 `canonical`을 넣고 `sitemap.xml`에도 주소를 추가합니다. `noindex` 페이지는 사이트맵에 넣지 않습니다.
+- `404.html`은 지우지 않습니다. 없으면 Cloudflare Pages가 없는 주소에도 첫 화면을 200으로 돌려줍니다.
 
 ## 연락
 
